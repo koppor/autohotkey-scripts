@@ -5,6 +5,9 @@ My personal authotkey scripts.
 All bindings live in a single file: [MyScripts.ahk](MyScripts.ahk).
 Toggle a binding by commenting or uncommenting its line.
 
+Pressing an application shortcut while that application is already focused cycles to its next window on the current virtual desktop.
+If the application is not running on the current desktop, it is launched.
+
 ## Setup
 
 - Install [AutoHotkey] (v2).
